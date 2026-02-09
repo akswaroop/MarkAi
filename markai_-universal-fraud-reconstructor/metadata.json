@@ -1,0 +1,5 @@
+{
+  "name": "MarkAI: Universal Fraud Reconstructor",
+  "description": "An agnostic, high-performance anomaly detection engine designed for real-time transactional data reconstruction and threat monitoring.",
+  "requestFramePermissions": []
+}
